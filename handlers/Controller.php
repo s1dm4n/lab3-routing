@@ -1,0 +1,19 @@
+<?php
+
+class Controller
+{
+    public function main()
+    {
+        echo 'Главная страница';
+    }
+
+    public function sayHello(string $name)
+    {
+        echo "Привет, $name!";
+    }
+
+    public function sayBye(string $name)
+    {
+        echo "Пока, $name!";
+    }
+}

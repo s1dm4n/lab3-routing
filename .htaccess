@@ -1,0 +1,9 @@
+RewriteEngine On
+
+# Если запрос НЕ указывает на существующую папку
+RewriteCond %{REQUEST_FILENAME} !-d
+# и НЕ на существующий файл
+RewriteCond %{REQUEST_FILENAME} !-f
+
+# То перенаправляем всё на index.php, передавая адрес в параметр route
+RewriteRule ^(.*)$ index.php?route=$1 [QSA,L]
